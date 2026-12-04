@@ -10,17 +10,14 @@
   </a>
 </div>
 
----
+---### 👨‍💻 About Me
 
-### 👨‍💻 About Me
+🎓 **Artificial Intelligence** undergraduate focused on turning data, algorithms, and intelligent models into practical software solutions.
 
-🎓 I'm an **Artificial Intelligence** university student passionate about transforming data, algorithms, and models into real-world software applications.
-
-- 🔭 **Currently working on:** An AI-integrated Web Application for my graduation project.
-- 🌱 **Currently learning:** Machine Learning, Digital Image Processing, Computer Algorithms, and AWS Cloud.
-- 💡 **Interests:** Data Science, Computer Vision, Full-Stack Web Development, and Problem Solving.
-- 🤝 **Open to:** Collaborating on innovative AI and software engineering projects.
-
+- 🚀 **What I Build:** Developing AI-integrated web applications, data analysis pipelines, and computer vision solutions.
+- 🧠 **Core Background:** Experienced in Machine Learning, Digital Image Processing, Computer Algorithms, and AWS Cloud fundamentals.
+- 💡 **Focus Areas:** Applied AI, Data Science, Full-Stack Web Development, and scalable software architecture.
+- 🤝 **Collaboration:** Open to contributing to impactful AI, data-driven, and software engineering projects.
 ---
 
 ### 🛠️ Tech Stack & Tools
