@@ -1,6 +1,13 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ahmad%20Al-Dala&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20Student%20%7C%20AI%20%26%20Web%20Developer&descAlignY=60&descSize=18" width="100%" />
+  <div align="center">
+
+# 👋 Ahmad Al-Dala
+### Artificial Intelligence Undergraduate | AI & Web Developer
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+Undergraduate+%26+Machine+Learning+Enthusiast;Building+AI-Powered+Web+Applications;Computer+Vision+%26+Data+Science)](https://git.io/typing-svg)
+
+</div>
 </div>
 
 <!-- Dynamic Typing Animation -->
