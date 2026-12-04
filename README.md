@@ -1,11 +1,49 @@
-### Hi there 👋, I'm Ahmad!
+<!-- Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ahmad%20Al-Dala&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20Student%20%7C%20AI%20%26%20Web%20Developer&descAlignY=60&descSize=18" width="100%" />
+</div>
 
-🎓 I'm an **Artificial Intelligence** university student passionate about turning data and algorithms into practical software solutions.
+<!-- Dynamic Typing Animation -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Ahmad+%F0%9F%91%8B;AI+Undergraduate+%26+Machine+Learning+Enthusiast;Building+AI-Powered+Web+Applications;Exploring+Computer+Vision+%26+Cloud+Computing" alt="Typing SVG" />
+  </a>
+</div>
 
-- 🔭 **Currently working on:** AI-driven web applications and graduation project development.
-- 🌱 **Currently learning:** Machine Learning, Digital Image Processing, Cloud Computing (AWS), and Algorithms.
-- 💻 **Tech Stack:** 
-  - **Languages:** Python, C#, JavaScript, HTML/CSS, Prolog
-  - **Data & AI:** NumPy, Pandas, Computer Vision
-  - **Tools:** Git, GitHub, PyCharm, Visual Studio
-- 🤝 **Open to:** Collaborating on AI, Data Science, and Web Development projects.
+---
+
+### 👨‍💻 About Me
+
+🎓 I'm an **Artificial Intelligence** university student passionate about transforming data, algorithms, and models into real-world software applications.
+
+- 🔭 **Currently working on:** An AI-integrated Web Application for my graduation project.
+- 🌱 **Currently learning:** Machine Learning, Digital Image Processing, Computer Algorithms, and AWS Cloud.
+- 💡 **Interests:** Data Science, Computer Vision, Full-Stack Web Development, and Problem Solving.
+- 🤝 **Open to:** Collaborating on innovative AI and software engineering projects.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,cs,js,html,css,aws,git,github,pycharm,visualstudio,vscode&perline=6" alt="Tech Stack Icons" />
+</div>
+
+* **Languages:** Python, C#, JavaScript, HTML5, CSS3, Prolog
+* **Data & AI:** NumPy, Pandas, Digital Image Processing, Machine Learning
+* **Cloud & Dev Tools:** AWS, Git, GitHub, PyCharm, Visual Studio
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
+</div>
