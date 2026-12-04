@@ -27,8 +27,8 @@
 
 </div>
 
-* **Languages:** Python, C#, JavaScript, HTML5, CSS3, Prolog
-* **Data & AI:** NumPy, Pandas, Digital Image Processing, Machine Learning
+* **Languages:** Python, C++, C#, JavaScript, HTML5, CSS3, Prolog
+* **Data & AI:** NumPy, Pandas, Digital Image Processing, Machine Learning, Deep Learning
 * **Cloud & Dev Tools:** AWS, Git, GitHub, PyCharm, Visual Studio
 
 ---
